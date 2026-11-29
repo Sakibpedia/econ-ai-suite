@@ -1,0 +1,59 @@
+{
+  "owner": "Sakibpedia",
+  "suites": [
+    {
+      "repo": "econometrics-workbench",
+      "title": "Econometrics Workbench",
+      "description": "5 modules: regression, causal impact, panels, cointegration, forecasting",
+      "release": "v1.1.1"
+    },
+    {
+      "repo": "macro-policy-lab",
+      "title": "Macro & Policy Lab",
+      "description": "6 modules: inflation, labour, growth, fiscal, monetary, exchange rates",
+      "release": "v1.1.1"
+    },
+    {
+      "repo": "market-welfare-studio",
+      "title": "Market & Welfare Studio",
+      "description": "5 modules: elasticity, concentration, welfare, trade gravity, input-output",
+      "release": "v1.1.1"
+    },
+    {
+      "repo": "inequality-data-studio",
+      "title": "Inequality & Data Studio",
+      "description": "4 modules: Gini, poverty, HDI, data cleaning",
+      "release": "v1.1.1"
+    },
+    {
+      "repo": "risk-investment-studio",
+      "title": "Risk & Investment Studio",
+      "description": "4 modules: cost-benefit, risk, portfolio, stress testing",
+      "release": "v1.1.1"
+    }
+  ],
+  "tool_repos": [
+    "causal-impact",
+    "regression-desk",
+    "causal-impact",
+    "time-series-forecaster",
+    "cointegration-lab",
+    "panel-data-analyzer",
+    "inflation-monitor",
+    "labor-market-analyzer",
+    "growth-accounting",
+    "fiscal-sustainability",
+    "monetary-policy-sim",
+    "exchange-rate-lab",
+    "trade-gravity",
+    "market-structure",
+    "welfare-economics",
+    "gini-inequality",
+    "input-output",
+    "cost-benefit",
+    "risk-econometrics",
+    "econ-data-cleaner"
+  ],
+  "copyright": "S M Nazmuz Sakib <sakibpedia@gmail.com>",
+  "license": "MIT"
+}
